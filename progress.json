@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T11:51:16.635Z",
+  "updatedAt": "2026-12-07T11:53:27.143Z",
   "settings": {
     "dailyNewLimit": 50,
     "perDeckLimits": {},
     "swipeEnabled": true,
     "autoPlayAudio": true,
-    "updatedAt": "2026-12-07T11:51:16.635Z"
+    "updatedAt": "2026-12-07T11:53:27.143Z"
   },
   "cards": {
     "sondhi_bicched:1796546341297": {
@@ -848,15 +848,64 @@
       "lapses": 0,
       "learningStep": 0,
       "lastReview": "2026-12-07T11:49:48.073Z"
+    },
+    "bangla_somash_grade15_16:1796644075732": {
+      "state": 1,
+      "due": "2026-12-07T12:02:23.432Z",
+      "stability": 3.1262,
+      "difficulty": 5.3146,
+      "elapsedDays": 0,
+      "scheduledDays": 0,
+      "reps": 1,
+      "lapses": 0,
+      "learningStep": 1,
+      "lastReview": "2026-12-07T11:52:23.432Z"
+    },
+    "bangla_somash_grade15_16:1796644075734": {
+      "state": 1,
+      "due": "2026-12-07T11:58:49.000Z",
+      "stability": 1.1829,
+      "difficulty": 6.5085,
+      "elapsedDays": 0,
+      "scheduledDays": 0,
+      "reps": 1,
+      "lapses": 0,
+      "learningStep": 0,
+      "lastReview": "2026-12-07T11:52:49.000Z"
+    },
+    "bangla_somash_grade15_16:1796644075736": {
+      "state": 1,
+      "due": "2026-12-07T11:58:54.472Z",
+      "stability": 1.1829,
+      "difficulty": 6.5085,
+      "elapsedDays": 0,
+      "scheduledDays": 0,
+      "reps": 1,
+      "lapses": 0,
+      "learningStep": 0,
+      "lastReview": "2026-12-07T11:52:54.472Z"
+    },
+    "bangla_somash_grade15_16:1796644075738": {
+      "state": 1,
+      "due": "2026-12-07T12:03:04.640Z",
+      "stability": 3.1262,
+      "difficulty": 5.3146,
+      "elapsedDays": 0,
+      "scheduledDays": 0,
+      "reps": 1,
+      "lapses": 0,
+      "learningStep": 1,
+      "lastReview": "2026-12-07T11:53:04.640Z"
     }
   },
   "dailyNewCounts": {
     "2026-12-07": {
-      "apkg:sondhi_bicched:1715000009002": 70
+      "apkg:sondhi_bicched:1715000009002": 70,
+      "apkg:bangla_somash_grade15_16:2059400110": 4
     }
   },
   "dailyReviews": {
-    "2026-12-07": 129
+    "2026-12-07": 133
   },
   "reviewLogs": [
     {
@@ -2535,6 +2584,58 @@
       "elapsedDays": 0,
       "scheduledDays": 4,
       "review": "2026-12-07T11:51:08.696Z"
+    },
+    {
+      "id": "bangla_somash_grade15_16:1796644075732|2026-12-07T11:52:23.432Z",
+      "cardId": "bangla_somash_grade15_16:1796644075732",
+      "deckId": "apkg:bangla_somash_grade15_16:2059400110",
+      "rating": 3,
+      "state": 0,
+      "due": "2026-12-07T12:02:23.432Z",
+      "stability": 3.1262,
+      "difficulty": 5.3146,
+      "elapsedDays": 0,
+      "scheduledDays": 0,
+      "review": "2026-12-07T11:52:23.432Z"
+    },
+    {
+      "id": "bangla_somash_grade15_16:1796644075734|2026-12-07T11:52:49.000Z",
+      "cardId": "bangla_somash_grade15_16:1796644075734",
+      "deckId": "apkg:bangla_somash_grade15_16:2059400110",
+      "rating": 2,
+      "state": 0,
+      "due": "2026-12-07T11:58:49.000Z",
+      "stability": 1.1829,
+      "difficulty": 6.5085,
+      "elapsedDays": 0,
+      "scheduledDays": 0,
+      "review": "2026-12-07T11:52:49.000Z"
+    },
+    {
+      "id": "bangla_somash_grade15_16:1796644075736|2026-12-07T11:52:54.472Z",
+      "cardId": "bangla_somash_grade15_16:1796644075736",
+      "deckId": "apkg:bangla_somash_grade15_16:2059400110",
+      "rating": 2,
+      "state": 0,
+      "due": "2026-12-07T11:58:54.472Z",
+      "stability": 1.1829,
+      "difficulty": 6.5085,
+      "elapsedDays": 0,
+      "scheduledDays": 0,
+      "review": "2026-12-07T11:52:54.472Z"
+    },
+    {
+      "id": "bangla_somash_grade15_16:1796644075738|2026-12-07T11:53:04.640Z",
+      "cardId": "bangla_somash_grade15_16:1796644075738",
+      "deckId": "apkg:bangla_somash_grade15_16:2059400110",
+      "rating": 3,
+      "state": 0,
+      "due": "2026-12-07T12:03:04.640Z",
+      "stability": 3.1262,
+      "difficulty": 5.3146,
+      "elapsedDays": 0,
+      "scheduledDays": 0,
+      "review": "2026-12-07T11:53:04.640Z"
     }
   ]
 }
