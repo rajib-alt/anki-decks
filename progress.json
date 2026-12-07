@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-07T07:53:11.344Z",
+  "settings": {
+    "dailyNewLimit": 50,
+    "perDeckLimits": {},
+    "swipeEnabled": true,
+    "autoPlayAudio": true,
+    "updatedAt": "2026-12-07T07:53:11.344Z"
+  },
+  "cards": {},
+  "dailyNewCounts": {},
+  "dailyReviews": {},
+  "reviewLogs": []
+}
