@@ -1,25 +1,25 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T08:10:09.736Z",
+  "updatedAt": "2026-12-07T08:10:19.370Z",
   "settings": {
     "dailyNewLimit": 50,
     "perDeckLimits": {},
     "swipeEnabled": true,
     "autoPlayAudio": true,
-    "updatedAt": "2026-12-07T08:10:09.736Z"
+    "updatedAt": "2026-12-07T08:10:19.370Z"
   },
   "cards": {
     "sondhi_bicched:1796546341297": {
       "state": 2,
-      "due": "2026-12-22T07:53:35.383Z",
-      "stability": 15.4722,
-      "difficulty": 3.2829,
-      "elapsedDays": 0,
-      "scheduledDays": 15,
-      "reps": 1,
+      "due": "2026-12-24T08:10:15.558Z",
+      "stability": 15.5824,
+      "difficulty": 2.5066,
+      "elapsedDays": 0.01,
+      "scheduledDays": 17,
+      "reps": 2,
       "lapses": 0,
       "learningStep": 0,
-      "lastReview": "2026-12-07T07:53:35.383Z"
+      "lastReview": "2026-12-07T08:10:15.558Z"
     },
     "sondhi_bicched:1796546341298": {
       "state": 2,
@@ -616,7 +616,7 @@
     }
   },
   "dailyReviews": {
-    "2026-12-07": 71
+    "2026-12-07": 72
   },
   "reviewLogs": [
     {
@@ -1541,6 +1541,19 @@
       "elapsedDays": 0,
       "scheduledDays": 2,
       "review": "2026-12-07T08:00:26.974Z"
+    },
+    {
+      "id": "sondhi_bicched:1796546341297|2026-12-07T08:10:15.558Z",
+      "cardId": "sondhi_bicched:1796546341297",
+      "deckId": "apkg:sondhi_bicched:1715000009002",
+      "rating": 4,
+      "state": 2,
+      "due": "2026-12-24T08:10:15.558Z",
+      "stability": 15.5824,
+      "difficulty": 2.5066,
+      "elapsedDays": 0.01,
+      "scheduledDays": 17,
+      "review": "2026-12-07T08:10:15.558Z"
     }
   ]
 }
